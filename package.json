@@ -1,0 +1,7 @@
+{
+  "type": "module",
+  "dependencies": {
+    "@api/opensea": "file:.api/apis/opensea",
+    "dotenv": "^17.2.1"
+  }
+}

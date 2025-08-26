@@ -1,0 +1,9 @@
+{
+  "contractAddress": "0x78f190eFe7B9198b76207F14d90ba96FB782680e",
+  "totalSupply": 100,
+  "delayMs": 250,
+  "maxRetries": 3,
+  "batchSize": 10,
+  "chain": "ethereum",
+  "progressFile": "progress.json"
+}
